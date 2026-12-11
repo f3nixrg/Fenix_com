@@ -69,13 +69,13 @@ export default function App() {
 
             <div className="flex flex-wrap gap-4 mb-8 w-full sm:w-auto">
               <a 
-                href="/CV.pdf" 
+                href="/RENATA RESENDIZ GARCIA.pdf" 
                 download 
                 className="px-6 py-3 rounded-xl bg-[#1c2541] border border-purple-400/50 hover:bg-purple-900/40 text-purple-200 font-medium text-sm transition flex items-center gap-2">
                 📄 Conoce mi CV
               </a>
               <a 
-                href="/mi_llave_publica.asc" 
+                href="/my_public.pem" 
                 download 
                 className="px-6 py-3 rounded-xl bg-[#1c2541] border border-purple-400/50 hover:bg-purple-900/40 text-purple-300 font-medium text-sm transition flex items-center gap-2">
                 🔑 Mi llave publica
